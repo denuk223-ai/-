@@ -1,0 +1,1 @@
+/Users/admin/Desktop/MyConsoleApp/BlazorApp1/MyBlazorWasmApp/dist/web.config
